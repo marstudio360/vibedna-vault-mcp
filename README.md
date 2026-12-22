@@ -1,4 +1,6 @@
 # VibeDNA Vault MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-marstudio360-vibedna-vault-mcp-e9d367f2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-marstudio360-vibedna-vault-mcp-e9d367f2)
+
 
 Encrypted local vault for API keys. Your AI fetches keys on demand and scans code for leaks.
 
